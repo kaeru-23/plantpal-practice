@@ -10,6 +10,9 @@ const readings = [
   { name: "Monstera", moisture: 22 },
   { name: "Snake Plant", moisture: 15 },
   { name: "Pothos", moisture: 64 },
+  { name: "Tulip", moisture: 30 },// A plant with a moisture of 30 should not need water, only if it is less than 30 then it needs water.
+  { name: "Rose", moisture: 25 },
+  { name: "Sunflower", moisture: 92 },
 ];
 
 function needsWater(list) {
